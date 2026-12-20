@@ -1,2 +1,1 @@
-import commonService from './common.service';
-export default commonService;
+export { default } from './service';

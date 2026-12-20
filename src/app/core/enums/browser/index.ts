@@ -1,1 +1,1 @@
-export * from './windowScrollDirection.enum';
+export * from './enum';

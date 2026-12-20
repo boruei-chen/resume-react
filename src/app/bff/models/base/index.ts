@@ -1,2 +1,1 @@
-export * from './responseHeader';
-export * from './baseResponse';
+export * from './response';

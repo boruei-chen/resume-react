@@ -1,2 +1,1 @@
-import Avatar from './Avatar.component';
-export default Avatar;
+export { default } from './Avatar';

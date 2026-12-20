@@ -1,2 +1,1 @@
-import HistoryGallery from './HistoryGallery.component';
-export default HistoryGallery;
+export { default } from './HistoryGallery';

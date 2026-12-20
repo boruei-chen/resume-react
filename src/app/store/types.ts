@@ -1,3 +1,3 @@
-import rootReducer from 'app/store/rootReducer';
+import reducer from './reducer';
 
-export type RootState = ReturnType<typeof rootReducer>;
+export type StoreState = ReturnType<typeof reducer>;

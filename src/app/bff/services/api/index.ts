@@ -1,2 +1,1 @@
-import apiService from './api.service';
-export default apiService;
+export { default } from './service';

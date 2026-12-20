@@ -1,1 +1,1 @@
-export * from './returnCodes.enum';
+export * from './enum';

@@ -1,1 +1,1 @@
-export * from './mainPageData.resp';
+export * from './response';

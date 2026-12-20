@@ -1,2 +1,1 @@
-import Site from './Site.component';
-export default Site;
+export { default } from './Site';

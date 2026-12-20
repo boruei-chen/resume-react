@@ -1,2 +1,1 @@
-import Icon from './Icon.component';
-export default Icon;
+export { default } from './Icon';
