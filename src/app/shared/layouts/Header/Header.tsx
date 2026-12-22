@@ -139,9 +139,6 @@ const Header = (props: Props) => {
           </S.Header.ContactList>
           <S.Header.Divider />
           <S.Header.Links>
-            <S.Header.Link href="https://instagram.com/boruei.brc?igshid=OGQ5ZDc2ODk2ZA==" target="_blank">
-              <Icon name={IconNamesEnum.Instagram} color={IconColorsEnum.Grayscale} width={16} height={16} />
-            </S.Header.Link>
             <S.Header.Link href="https://www.linkedin.com/in/%E6%9F%8F%E7%9D%BF-%E9%99%B3-a2719229a/" target="_blank">
               <Icon name={IconNamesEnum.LinkedIn} color={IconColorsEnum.Grayscale} width={15} height={15} />
             </S.Header.Link>

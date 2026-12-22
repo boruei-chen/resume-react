@@ -59,14 +59,6 @@ export const Main = Object.assign(
 
 // Profile
 const ProfileIcon = styled(Icon)`
-  ${props => props.name === IconNamesEnum.Instagram && css`
-    width: 30px;
-    height: 30px;
-    ${responsive.breakpoint.medium} {
-      width: 25px;
-      height: 25px;
-    }
-  `}
   ${props => props.name === IconNamesEnum.LinkedIn && css`
     width: 28px;
     height: 28px;
@@ -101,20 +93,16 @@ const ProfileLink = styled.a`
   &:hover {
     opacity: 1;
   }
-  &:not(:last-child) {
-    margin-right: .9375rem;
-  }
-  ${responsive.breakpoint.medium} {
-    &:not(:last-child) {
-      margin-right: .75rem;
-    }
-  }
 `;
 
 const ProfileLinks = styled.div`
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: .9375rem;
+  ${responsive.breakpoint.medium} {
+    column-gap: .75rem;
+  }
   ${responsive.breakpoint.small} {
     margin-top: 1.25rem;
   }
@@ -135,17 +123,6 @@ const ProfileDivider = styled.hr`
   }
 `;
 
-const ProfileContactItem = styled.li`
-  &:not(:last-child) {
-    margin-right: 2.5rem;
-  }
-  ${responsive.breakpoint.medium} {
-    &:not(:last-child) {
-      margin-right: 1.5625rem;
-    }
-  }
-`;
-
 const ProfileContactList = styled.ul`
   list-style: none;
   color: ${variables.palette.site.fontColor.secondary};
@@ -154,6 +131,10 @@ const ProfileContactList = styled.ul`
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: 2.5rem;
+  ${responsive.breakpoint.medium} {
+    column-gap: 1.5625rem;
+  }
 `;
 
 const ProfileInformation = styled.div`
@@ -210,7 +191,6 @@ export const Profile = Object.assign(
     JobTitle: ProfileJobTitle,
     Information: ProfileInformation,
     ContactList: ProfileContactList,
-    ContactItem: ProfileContactItem,
     Divider: ProfileDivider,
     Links: ProfileLinks,
     Link: ProfileLink,
@@ -236,11 +216,7 @@ const SkillsSkillTag = styled.li<{ $nodePackage?: boolean }>`
   border-radius: 13px;
   line-height: 1;
   box-sizing: border-box;
-  margin-bottom: .3125rem;
   padding: .3125rem .625rem;
-  &:not(:last-child) {
-    margin-right: .3125rem;
-  }
   ${props => props.$nodePackage && css`
     background-color: ${variables.palette.tag.bgColor.nodepkg};
     color: ${variables.palette.tag.fontColor.nodepkg};
@@ -288,33 +264,41 @@ const SkillsIcon = styled(Icon)`
       height: 36px;
     }
   `}
-  ${props => props.name === IconNamesEnum.Angular && css`
-    width: 39.21px;
+  ${props => props.name === IconNamesEnum.NextJs && css`
+    width: 41px;
     height: 41px;
     ${responsive.breakpoint.medium} {
-      width: 34.42px;
+      width: 36px;
+      height: 36px;
+    }
+  `}
+  ${props => props.name === IconNamesEnum.Angular && css`
+    width: 38.77px;
+    height: 41px;
+    ${responsive.breakpoint.medium} {
+      width: 34.04px;
+      height: 36px;
+    }
+  `}
+  ${props => props.name === IconNamesEnum.NodeJs && css`
+    width: 36.23px;
+    height: 41px;
+    ${responsive.breakpoint.medium} {
+      width: 31.81px;
       height: 36px;
     }
   `}
 `;
 
 const SkillsSkillItem = styled.li`
-  margin-bottom: 1.25rem;
   display: flex;
   flex-direction: row;
   align-items: center;
-  &:not(:last-child) {
-    margin-right: 2.5rem;
-  }
   span {
     font-size: 1.25rem;
     margin-left: .625rem;
   }
   ${responsive.breakpoint.medium} {
-    margin-bottom: .9375rem;
-    &:not(:last-child) {
-      margin-right: 1.875rem;
-    }
     span {
       font-size: 1.125rem;
     }
@@ -354,13 +338,15 @@ const SkillsSection = styled.div`
   }
   &:nth-child(1) {
     ${SkillsSkillList} {
-      margin-bottom: -1.25rem;
+      row-gap: 1.25rem;
+      column-gap: 2.5rem;
     }
   }
   &:nth-child(2),
   &:nth-child(3) {
     ${SkillsSkillList} {
-      margin-bottom: -.3125rem;
+      row-gap: .3125rem;
+      column-gap: .3125rem;
     }
   }
   ${responsive.breakpoint.medium} {
@@ -369,7 +355,8 @@ const SkillsSection = styled.div`
     }
     &:nth-child(1) {
       ${SkillsSkillList} {
-        margin-bottom: -.9375rem;
+        row-gap: .9375rem;
+        column-gap: 1.875rem;
       }
     }
   }
@@ -396,9 +383,6 @@ const WorkExperienceConductItem = styled.li`
   line-height: 1.25;
   display: flex;
   flex-direction: row;
-  &:not(:last-child) {
-    margin-bottom: .4375rem;
-  }
   &::before {
     content: '';
     width: 3px;
@@ -412,9 +396,6 @@ const WorkExperienceConductItem = styled.li`
   }
   ${responsive.breakpoint.medium} {
     font-size: .75rem;
-    &:not(:last-child) {
-      margin-bottom: .3125rem;
-    }
   }
 `;
 
@@ -424,8 +405,12 @@ const WorkExperienceConductContent = styled.ul`
   border-radius: 10px;
   margin: 0;
   padding: .9375rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: .4375rem;
   ${responsive.breakpoint.medium} {
     padding: .625rem .9375rem;
+    row-gap: .3125rem;
   }
 `;
 
@@ -502,7 +487,6 @@ const WorkExperiencePreferment = styled.div`
 const WorkExperiencePeriod = styled.div`
   color: ${variables.palette.site.fontColor.secondary};
   font-size: .875rem;
-  margin-top: .3125rem;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -540,7 +524,6 @@ const WorkExperiencePeriod = styled.div`
 
 const WorkExperienceCompanyName = styled.div`
   color: ${variables.palette.site.fontColor.secondary};
-  margin-top: .3125rem;
 `;
 
 const WorkExperienceJobTitle = styled.div`
@@ -551,12 +534,9 @@ const WorkExperienceJobTitle = styled.div`
 `;
 
 const WorkExperienceJobInformation = styled.div`
-  margin-left: 2.5rem;
   display: flex;
   flex-direction: column;
-  ${responsive.breakpoint.medium} {
-    margin-left: 1.5625rem;
-  }
+  row-gap: .3125rem;
 `;
 
 const WorkExperienceCompanyLogo = styled.div`
@@ -588,6 +568,10 @@ const WorkExperienceItemHeader = styled.div`
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: 2.5rem;
+  ${responsive.breakpoint.medium} {
+    column-gap: 1.5625rem;
+  }
 `;
 
 const WorkExperienceItem = styled.div`
@@ -627,9 +611,6 @@ const ProjectExperienceConductItem = styled.li`
   line-height: 1.25;
   display: flex;
   flex-direction: row;
-  &:not(:last-child) {
-    margin-bottom: .4375rem;
-  }
   &::before {
     content: '';
     width: 3px;
@@ -643,16 +624,19 @@ const ProjectExperienceConductItem = styled.li`
   }
   ${responsive.breakpoint.medium} {
     font-size: .75rem;
-    &:not(:last-child) {
-      margin-bottom: .3125rem;
-    }
   }
 `;
 
 const ProjectExperienceConductContent = styled.ul`
   list-style: none;
-  margin: .625rem 0 0 0;
+  margin: .9375rem 0 0 0;
   padding: 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: .4375rem;
+  ${responsive.breakpoint.medium} {
+    row-gap: .3125rem;
+  }
 `;
 
 const ProjectExperienceNodePackageTag = styled.div`
@@ -661,19 +645,16 @@ const ProjectExperienceNodePackageTag = styled.div`
   color: ${variables.palette.tag.fontColor.nodepkg};
   font-size: .75rem;
   line-height: 1;
-  margin-bottom: .3125rem;
   padding: .3125rem .625rem;
-  &:not(:last-child) {
-    margin-right: .3125rem;
-  }
 `;
 
 const ProjectExperienceNodePackages = styled.div`
-  margin: .9375rem 0 -.3125rem 0;
+  margin-top: .9375rem;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
+  gap: .3125rem;
 `;
 
 const ProjectExperienceIcon = styled(Icon)`
@@ -685,12 +666,28 @@ const ProjectExperienceIcon = styled(Icon)`
       height: 33px;
     }
   `}
-  ${props => props.name === IconNamesEnum.Angular && css`
-    width: 39.21px;
+  ${props => props.name === IconNamesEnum.NextJs && css`
+    width: 41px;
     height: 41px;
     ${responsive.breakpoint.medium} {
-      width: 31.55px;
+      width: 33px;
       height: 33px;
+    }
+  `}
+  ${props => props.name === IconNamesEnum.Angular && css`
+    width: 38.77px;
+    height: 41px;
+    ${responsive.breakpoint.medium} {
+      width: 31.2px;
+      height: 33px;
+    }
+  `}
+  ${props => props.name === IconNamesEnum.JavaScript && css`
+    width: 40px;
+    height: 40px;
+    ${responsive.breakpoint.medium} {
+      width: 32px;
+      height: 32px;
     }
   `}
   ${props => props.name === IconNamesEnum.TypeScript && css`
@@ -708,17 +705,9 @@ const ProjectExperienceTechnologies = styled.div`
   display: flex;
   flex-direction: row;
   align-items: center;
-  & > * {
-    &:not(:last-child) {
-      margin-right: .625rem;
-    }
-  }
+  column-gap: .625rem;
   ${responsive.breakpoint.medium} {
-    & > * {
-      &:not(:last-child) {
-        margin-right: .5rem;
-      }
-    }
+    column-gap: .5rem;
   }
 `;
 
@@ -736,11 +725,8 @@ const ProjectExperienceName = styled.div`
 
 const ProjectExperienceItemContent = styled.div`
   width: calc(100% - (49.107142% + 2.5rem));
-  margin-left: 2.5rem;
   ${responsive.breakpoint.medium} {
     width: 100%;
-    margin-top: .9375rem;
-    margin-left: 0;
   }
 `;
 
@@ -751,7 +737,7 @@ const ProjectExperienceItemMedia = styled.div`
   border-radius: 15px;
   box-shadow: 0 8px 20px ${rgba(variables.palette.base.black, 0.15)};
   overflow: hidden;
-  video {
+  img {
     width: 100%;
     vertical-align: top;
   }
@@ -769,6 +755,8 @@ const ProjectExperienceItem = styled.div`
   display: flex;
   flex-direction: row;
   align-items: flex-start;
+  row-gap: .9375rem;
+  column-gap: 2.5rem;
   &:not(:last-child) {
     margin-bottom: 3.125rem;
   }
@@ -805,9 +793,6 @@ const SideProjectsConductItem = styled.li`
   line-height: 1.25;
   display: flex;
   flex-direction: row;
-  &:not(:last-child) {
-    margin-bottom: .4375rem;
-  }
   &::before {
     content: '';
     width: 3px;
@@ -821,9 +806,6 @@ const SideProjectsConductItem = styled.li`
   }
   ${responsive.breakpoint.medium} {
     font-size: .75rem;
-    &:not(:last-child) {
-      margin-bottom: .3125rem;
-    }
   }
 `;
 
@@ -831,8 +813,12 @@ const SideProjectsConductContent = styled.ul`
   list-style: none;
   margin: .9375rem 0 0 0;
   padding: 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: .4375rem;
   ${responsive.breakpoint.medium} {
     margin-top: .75rem;
+    row-gap: .3125rem;
   }
 `;
 
@@ -910,10 +896,10 @@ const SideProjectsIcon = styled(Icon)`
     }
   `}
   ${props => props.name === IconNamesEnum.Angular && css`
-    width: 39.21px;
+    width: 38.77px;
     height: 41px;
     ${responsive.breakpoint.medium} {
-      width: 31.55px;
+      width: 31.2px;
       height: 33px;
     }
   `}
@@ -968,12 +954,7 @@ const SideProjectsIcon = styled(Icon)`
 `;
 
 const SideProjectsItemContent = styled.div`
-  width: calc(100% - (100px + 2.5rem));
-  margin-left: 2.5rem;
-  ${responsive.breakpoint.medium} {
-    width: calc(100% - (80px + 1.5625rem));
-    margin-left: 1.5625rem;
-  }
+  flex: 1;
   ${responsive.breakpoint.small} {
     width: 100%;
     margin-top: .625rem;
@@ -1004,10 +985,12 @@ const SideProjectsItem = styled.div`
   display: flex;
   flex-direction: row;
   align-items: flex-start;
+  column-gap: 2.5rem;
   &:not(:last-child) {
     margin-bottom: 3.125rem;
   }
   ${responsive.breakpoint.medium} {
+    column-gap: 1.5625rem;
     &:not(:last-child) {
       margin-bottom: 2.1875rem;
     }

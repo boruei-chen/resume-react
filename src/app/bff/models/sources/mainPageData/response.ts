@@ -81,7 +81,7 @@ export interface WorkExperience {
   jobTitle: string;
   period: {
     startDate: string;
-    endDate: string;
+    endDate: string | null;
   };
   preferment: Array<{
     id: string;
@@ -97,7 +97,7 @@ export interface WorkExperience {
 export interface ProjectExperience {
   id: string;
   media: {
-    video: string;
+    cover: string;
   };
   name: string;
   type: string;

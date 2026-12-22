@@ -23,13 +23,6 @@
       ],
       "links": [
         {
-          "id": "profile__link__instagram",
-          "icon": {
-            "name": "instagram"
-          },
-          "url": "https://instagram.com/boruei.brc?igshid=OGQ5ZDc2ODk2ZA=="
-        },
-        {
           "id": "profile__link__linkedin",
           "icon": {
             "name": "linkedin"
@@ -236,6 +229,81 @@
             "text": "TypeScript"
           }
         ]
+      },
+      {
+        "id": "history__2024",
+        "media": {
+          "image": "Boruei-Chen.png"
+        },
+        "enName": "BO-RUEI CHEN",
+        "year": "2024",
+        "yearUnitText": "年",
+        "companyName": "網訊科技股份有限公司",
+        "jobTitle": "資深前端工程師",
+        "technologies": [
+          {
+            "id": "history__2024__technology__nextjs",
+            "text": "Next.js"
+          },
+          {
+            "id": "history__2024__technology__react",
+            "text": "React"
+          },
+          {
+            "id": "history__2024__technology__typescript",
+            "text": "TypeScript"
+          }
+        ]
+      },
+      {
+        "id": "history__2025",
+        "media": {
+          "image": "Boruei-Chen.png"
+        },
+        "enName": "BO-RUEI CHEN",
+        "year": "2025",
+        "yearUnitText": "年",
+        "companyName": "網訊科技股份有限公司",
+        "jobTitle": "資深前端工程師",
+        "technologies": [
+          {
+            "id": "history__2025__technology__nextjs",
+            "text": "Next.js"
+          },
+          {
+            "id": "history__2025__technology__react",
+            "text": "React"
+          },
+          {
+            "id": "history__2025__technology__typescript",
+            "text": "TypeScript"
+          }
+        ]
+      },
+      {
+        "id": "history__2026",
+        "media": {
+          "image": "Boruei-Chen.png"
+        },
+        "enName": "BO-RUEI CHEN",
+        "year": "2026",
+        "yearUnitText": "年",
+        "companyName": "網訊科技股份有限公司",
+        "jobTitle": "資深前端工程師",
+        "technologies": [
+          {
+            "id": "history__2026__technology__nextjs",
+            "text": "Next.js"
+          },
+          {
+            "id": "history__2026__technology__react",
+            "text": "React"
+          },
+          {
+            "id": "history__2026__technology__typescript",
+            "text": "TypeScript"
+          }
+        ]
       }
     ],
     "skills": {
@@ -278,11 +346,25 @@
             "text": "React"
           },
           {
+            "id": "skills__front-end__nextjs",
+            "icon": {
+              "name": "nextjs"
+            },
+            "text": "Next.js"
+          },
+          {
             "id": "skills__front-end__angular",
             "icon": {
               "name": "angular"
             },
             "text": "Angular"
+          },
+          {
+            "id": "skills__front-end__nodejs",
+            "icon": {
+              "name": "nodejs"
+            },
+            "text": "Node.js"
           }
         ]
       },
@@ -292,6 +374,10 @@
           {
             "id": "skills__node-package__redux",
             "text": "redux"
+          },
+          {
+            "id": "skills__node-package__@reduxjs/toolkit",
+            "text": "@reduxjs/toolkit"
           },
           {
             "id": "skills__node-package__redux-saga",
@@ -308,6 +394,10 @@
           {
             "id": "skills__node-package__formik",
             "text": "formik"
+          },
+          {
+            "id": "skills__node-package__zod",
+            "text": "zod"
           },
           {
             "id": "skills__node-package__yup",
@@ -328,6 +418,10 @@
           {
             "id": "skills__node-package__primeng",
             "text": "primeng"
+          },
+          {
+            "id": "skills__node-package__tailwindcss",
+            "text": "tailwindcss"
           },
           {
             "id": "skills__node-package__bootstrap",
@@ -368,6 +462,14 @@
           {
             "id": "skills__node-package__lodash",
             "text": "lodash"
+          },
+          {
+            "id": "skills__node-package__decimaljs",
+            "text": "decimal.js"
+          },
+          {
+            "id": "skills__node-package__dayjs",
+            "text": "dayjs"
           },
           {
             "id": "skills__node-package__moment",
@@ -439,6 +541,10 @@
             "text": "Firebase"
           },
           {
+            "id": "skills__other__Jira",
+            "text": "Jira"
+          },
+          {
             "id": "skills__other__airtable",
             "text": "Airtable"
           },
@@ -455,6 +561,14 @@
             "text": "Mantis Bug Tracker"
           },
           {
+            "id": "skills__other__figma",
+            "text": "Figma"
+          },
+          {
+            "id": "skills__other__zeplin",
+            "text": "Zeplin"
+          },
+          {
             "id": "skills__other__storybook",
             "text": "Storybook"
           }
@@ -462,6 +576,65 @@
       }
     },
     "workExperience": [
+      {
+        "id": "work-experience__cyberinfo",
+        "company": {
+          "logo": "cyberinfo.png",
+          "name": "網訊科技股份有限公司"
+        },
+        "jobTitle": "資深前端工程師",
+        "period": {
+          "startDate": "2024/10",
+          "endDate": "2026/12"
+        },
+        "preferment": [],
+        "conductContent": [
+          {
+            "id": "work-experience__cyberinfo__conduct-item__1",
+            "text": "主要使用 Next.js（搭配 TypeScript）、React、JavaScript（jQuery）進行多項產品專案開發。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__2",
+            "text": "負責產品專案（3 個）、微信小程序（1 個）、內部專案（1 個）功能開發與維護。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__3",
+            "text": "具備架構設計經驗，主導產品專案架構建置、程式碼重構（至今完成 1 個專案重構，由 Vue 遷移至 Next.js）。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__4",
+            "text": "網頁切版、響應式網頁（Responsive Web Design，RWD）切版。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__5",
+            "text": "組件設計與開發、複合式組件（Compound Component）設計模式。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__6",
+            "text": "使用 Node.js 開發 QR Code 掃碼自動化列印服務，整合 USB 熱感印表機，優化消費者取貨流程體驗（平均出紙時間由 3 秒縮短至 1 秒內）。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__7",
+            "text": "與專案經理（兼 SA）合作，討論及評估功能的操作流程與動線的可行性、評估開發工時。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__8",
+            "text": "與 UI/UX 設計師合作，討論及評估版面佈局與動態效果的可行性。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__9",
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__10",
+            "text": "參與 Scrum 敏捷開發流程，採雙週 Sprint 進行，透過每日會議同步開發進度、任務安排、問題追蹤，提升團隊協作與開發效率。"
+          },
+          {
+            "id": "work-experience__cyberinfo__conduct-item__11",
+            "text": "應用 AI Agent 於日常開發流程，整合 Jira MCP、Zeplin MCP，讀取 Swagger 後端 API 規格，輔助需求分析、UI 設計稿解析、前端程式碼生成、重構及 Debug，提升開發效率。"
+          }
+        ]
+      },
       {
         "id": "work-experience__tpi",
         "company": {
@@ -471,7 +644,7 @@
         "jobTitle": "系統設計師",
         "period": {
           "startDate": "2019/03",
-          "endDate": null
+          "endDate": "2024/09"
         },
         "preferment": [
           {
@@ -493,47 +666,47 @@
         "conductContent": [
           {
             "id": "work-experience__tpi__conduct-item__1",
-            "text": "擔任事業處前端技術組組長。"
+            "text": "擔任事業處前端技術組組長（團隊約 3 位前端工程師）。"
           },
           {
             "id": "work-experience__tpi__conduct-item__2",
-            "text": "主要使用 React（搭配 TypeScript）進行專案開發。"
+            "text": "主要使用 React（搭配 TypeScript）、Angular 進行多項專案開發。"
           },
           {
             "id": "work-experience__tpi__conduct-item__3",
-            "text": "主要使用 Angular 進行專案開發。"
-          },
-          {
-            "id": "work-experience__tpi__conduct-item__4",
             "text": "負責架構設計與構建（現行架構已執行過多個專案）。"
           },
           {
-            "id": "work-experience__tpi__conduct-item__5",
+            "id": "work-experience__tpi__conduct-item__4",
             "text": "網頁切版、響應式網頁（Responsive Web Design，RWD）切版。"
           },
           {
+            "id": "work-experience__tpi__conduct-item__5",
+            "text": "組件設計與開發，包含 React、Angular 共用組件，以及 React 複合式組件（Compound Component）設計模式。"
+          },
+          {
             "id": "work-experience__tpi__conduct-item__6",
-            "text": "組件設計與開發（React、Angular）、複合式組件（Compound Component）設計與開發（React）。"
+            "text": "與系統分析師合作，討論及評估功能的操作流程與動線的可行性。"
           },
           {
             "id": "work-experience__tpi__conduct-item__7",
-            "text": "與系統分析師合作，討論、評估操作流程與動線的可行性。"
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
           },
           {
             "id": "work-experience__tpi__conduct-item__8",
-            "text": "與後端工程師合作，討論資料內容層級與格式、串接內部 API。"
+            "text": "帶領前端工程師進行專案開發，並協助解決技術問題，提供方向與實作建議。"
           },
           {
             "id": "work-experience__tpi__conduct-item__9",
-            "text": "負責協助事業處 Interview 前端工程師。"
+            "text": "負責專案開發項目工時評估及團隊人力分配，並與專案經理溝通討論。"
           },
           {
             "id": "work-experience__tpi__conduct-item__10",
-            "text": "指導前端工程師開發、技術面的問題，並給予方向。"
+            "text": "負責前端工程師招募面試，評估應徵者的前端技術能力與實務經驗。"
           },
           {
             "id": "work-experience__tpi__conduct-item__11",
-            "text": "專案開發項目的排程與分配。"
+            "text": "參與其他事業處專案人力支援。"
           }
         ]
       },
@@ -552,11 +725,11 @@
         "conductContent": [
           {
             "id": "work-experience__bi__conduct-item__1",
-            "text": "主要使用 JavaScript（搭配 jQuery）進行專案開發。"
+            "text": "主要使用 JavaScript（jQuery）進行專案開發。"
           },
           {
             "id": "work-experience__bi__conduct-item__2",
-            "text": "與 UI/UX 設計師合作，討論操作流程、評估動態效果的可行性。"
+            "text": "與 UI/UX 設計師合作，討論功能的操作流程、評估動態效果的可行性。"
           },
           {
             "id": "work-experience__bi__conduct-item__3",
@@ -564,7 +737,7 @@
           },
           {
             "id": "work-experience__bi__conduct-item__4",
-            "text": "與後端工程師合作，討論資料內容層級與格式、串接內部 API。"
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
           },
           {
             "id": "work-experience__bi__conduct-item__5",
@@ -583,9 +756,130 @@
     ],
     "projectExperience": [
       {
+        "id": "project-experience__cyberinfo-jyb",
+        "media": {
+          "cover": "cyberinfo-jyb.png"
+        },
+        "name": "集運幫",
+        "type": "日本美國集運第一品牌",
+        "technologies": [
+          {
+            "id": "project-experience__cyberinfo-jyb__technology__nextjs",
+            "icon": {
+              "name": "nextjs"
+            }
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__technology__typescript",
+            "icon": {
+              "name": "typescript"
+            }
+          }
+        ],
+        "nodePackages": [
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__tailwindcss",
+            "text": "tailwindcss"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__swiper",
+            "text": "swiper"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__redux",
+            "text": "redux"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__@reduxjs/toolkit",
+            "text": "@reduxjs/toolkit"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__redux-saga",
+            "text": "redux-saga"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__react-hook-form",
+            "text": "react-hook-form"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__yup",
+            "text": "yup"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__axios",
+            "text": "axios"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__node-package__eslint",
+            "text": "eslint"
+          }
+        ],
+        "conductContent": [
+          {
+            "id": "project-experience__cyberinfo-jyb__conduct-item__1",
+            "text": "使用 Next.js（搭配 TypeScript）進行開發。"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__conduct-item__2",
+            "text": "負責專案架構設計與構建、程式碼重構（由 Vue 遷移至 Next.js）。"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__conduct-item__3",
+            "text": "負責導入 ESLint 制定程式碼寫作風格與規範。"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__conduct-item__4",
+            "text": "組件的規劃設計與開發。"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__conduct-item__5",
+            "text": "與 UI/UX 設計師合作，討論及評估版面佈局與動態效果的可行性。"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__conduct-item__6",
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
+          },
+          {
+            "id": "project-experience__cyberinfo-jyb__conduct-item__7",
+            "text": "負責專案開發項目工時評估。"
+          }
+        ]
+      },
+      {
+        "id": "project-experience__cyberinfo-tgb",
+        "media": {
+          "cover": "cyberinfo-tgb.png"
+        },
+        "name": "代購幫",
+        "type": "日本美國代標代購服務",
+        "technologies": [
+          {
+            "id": "project-experience__cyberinfo-tgb__technology__javascript",
+            "icon": {
+              "name": "javascript"
+            }
+          }
+        ],
+        "nodePackages": [],
+        "conductContent": [
+          {
+            "id": "project-experience__cyberinfo-tgb__conduct-item__1",
+            "text": "使用 JavaScript（jQuery）、PHP 進行功能開發、維護。"
+          },
+          {
+            "id": "project-experience__cyberinfo-tgb__conduct-item__2",
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
+          },
+          {
+            "id": "project-experience__cyberinfo-tgb__conduct-item__3",
+            "text": "負責專案開發項目工時評估。"
+          }
+        ]
+      },
+      {
         "id": "project-experience__twfhclife-ois",
         "media": {
-          "video": "twfhclife-ois.mov"
+          "cover": "twfhclife-ois.png"
         },
         "name": "臺銀人壽",
         "type": "網路投保平台",
@@ -660,7 +954,7 @@
           },
           {
             "id": "project-experience__twfhclife-ois__conduct-item__5",
-            "text": "與後端工程師合作，討論資料內容層級與格式、串接內部 API。"
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
           },
           {
             "id": "project-experience__twfhclife-ois__conduct-item__6",
@@ -668,14 +962,14 @@
           },
           {
             "id": "project-experience__twfhclife-ois__conduct-item__7",
-            "text": "負責專案開發項目的排程與分配。"
+            "text": "負責專案開發項目工時評估與人力分配。"
           }
         ]
       },
       {
         "id": "project-experience__twfhclife-claim",
         "media": {
-          "video": "twfhclife-claim.mov"
+          "cover": "twfhclife-claim.png"
         },
         "name": "臺銀人壽",
         "type": "理賠作業系統",
@@ -750,7 +1044,7 @@
           },
           {
             "id": "project-experience__twfhclife-claim__conduct-item__5",
-            "text": "與後端工程師合作，討論資料內容層級與格式、串接內部 API。"
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
           },
           {
             "id": "project-experience__twfhclife-claim__conduct-item__6",
@@ -758,14 +1052,14 @@
           },
           {
             "id": "project-experience__twfhclife-claim__conduct-item__7",
-            "text": "負責專案開發項目的排程與分配。"
+            "text": "負責專案開發項目工時評估與人力分配。"
           }
         ]
       },
       {
         "id": "project-experience__chungkuo-cki",
         "media": {
-          "video": "chungkuo-cki.mov"
+          "cover": "chungkuo-cki.png"
         },
         "name": "兆豐產物保險",
         "type": "網路投保平台",
@@ -832,7 +1126,7 @@
           },
           {
             "id": "project-experience__chungkuo-cki__conduct-item__5",
-            "text": "與後端工程師合作，討論資料內容層級與格式、串接內部 API。"
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
           },
           {
             "id": "project-experience__chungkuo-cki__conduct-item__6",
@@ -840,14 +1134,14 @@
           },
           {
             "id": "project-experience__chungkuo-cki__conduct-item__7",
-            "text": "負責專案開發項目的排程與分配。"
+            "text": "負責專案開發項目工時評估與人力分配。"
           }
         ]
       },
       {
         "id": "project-experience__wwunion-wwu",
         "media": {
-          "video": "wwunion-wwu.mov"
+          "cover": "wwunion-wwu.png"
         },
         "name": "旺旺友聯產物保險",
         "type": "網路投保平台",
@@ -918,16 +1212,16 @@
           },
           {
             "id": "project-experience__wwunion-wwu__conduct-item__5",
-            "text": "與後端工程師合作，討論資料內容層級與格式、串接內部 API。"
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
           }
         ]
       },
       {
         "id": "project-experience__fubon-lrs",
         "media": {
-          "video": "fubon-lrs.mov"
+          "cover": "fubon-lrs.png"
         },
-        "name": "富邦產物保險",
+        "name": "納閩富邦再保險",
         "type": "再保系統",
         "technologies": [
           {
@@ -968,11 +1262,11 @@
           },
           {
             "id": "project-experience__fubon-lrs__conduct-item__3",
-            "text": "與後端工程師合作，討論資料內容層級與格式、串接內部 API。"
+            "text": "與後端工程師合作，討論 API 資料內容、層級與格式。"
           },
           {
             "id": "project-experience__fubon-lrs__conduct-item__4",
-            "text": "負責專案開發項目的排程與分配。"
+            "text": "負責專案開發項目工時評估與人力分配。"
           }
         ]
       }
@@ -1157,6 +1451,10 @@
           {
             "id": "side-projects__resume-react__conduct-item__3",
             "text": "使用 Styled Components，以組件的思考模式撰寫樣式。"
+          },
+          {
+            "id": "side-projects__resume-react__conduct-item__4",
+            "text": "使用 GitHub Actions 構建 CI/CD，實現自動化部署。"
           }
         ]
       },
@@ -1197,6 +1495,10 @@
           {
             "id": "side-projects__resume-ng__conduct-item__3",
             "text": "使用 Sass（搭配 BEM 命名模式）撰寫樣式。"
+          },
+          {
+            "id": "side-projects__resume-ng__conduct-item__4",
+            "text": "使用 GitHub Actions 構建 CI/CD，實現自動化部署。"
           }
         ]
       },

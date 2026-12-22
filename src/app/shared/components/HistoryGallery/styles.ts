@@ -10,9 +10,6 @@ const TechnologyTag = styled.li`
   line-height: 1;
   box-sizing: border-box;
   padding: .3125rem .625rem;
-  &:not(:last-child) {
-    margin-right: .3125rem;
-  }
 `;
 
 const Technologies = styled.ul`
@@ -22,6 +19,7 @@ const Technologies = styled.ul`
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: .3125rem;
 `;
 
 const JobTitle = styled.div`

@@ -63,9 +63,9 @@ const Main = () => {
               <S.Profile.Information>
                 <S.Profile.ContactList>
                   {pageDataState.profile.contactList.map(contactItem => (
-                    <S.Profile.ContactItem key={contactItem.id}>
+                    <li key={contactItem.id}>
                       {contactItem.text}
-                    </S.Profile.ContactItem>
+                    </li>
                   ))}
                 </S.Profile.ContactList>
                 <S.Profile.Divider />
@@ -157,7 +157,7 @@ const Main = () => {
                             <span>{workExperience.period.startDate}</span>
                             <span>-</span>
                             <span>{workExperience.period.endDate ?? '至今'}</span>
-                            <span>{commonService.calculateRangeDate(workExperience.period.startDate, workExperience.period.endDate)}</span>
+                            <span>{commonService.calculateDuration(workExperience.period.startDate, workExperience.period.endDate)}</span>
                           </S.WorkExperience.Period>
                         </S.WorkExperience.JobInformation>
                       </S.WorkExperience.ItemHeader>
@@ -197,9 +197,7 @@ const Main = () => {
                   {pageDataState.projectExperience.map(projectExperience => (
                     <S.ProjectExperience.Item key={projectExperience.id}>
                       <S.ProjectExperience.ItemMedia>
-                        <video autoPlay muted loop>
-                          <source src={assetsService.resolveVideo(`projects/${projectExperience.media.video}`)} type="video/mp4" />
-                        </video>
+                        <img src={assetsService.resolveImage(`projects/${projectExperience.media.cover}`)} alt={projectExperience.name} />
                       </S.ProjectExperience.ItemMedia>
                       <S.ProjectExperience.ItemContent>
                         <S.ProjectExperience.Name>{projectExperience.name}</S.ProjectExperience.Name>
@@ -209,13 +207,15 @@ const Main = () => {
                             <S.ProjectExperience.Icon name={technology.icon.name} key={technology.id} />
                           ))}
                         </S.ProjectExperience.Technologies>
-                        <S.ProjectExperience.NodePackages>
-                          {projectExperience.nodePackages.map(nodePackage => (
-                            <S.ProjectExperience.NodePackageTag key={nodePackage.id}>
-                              {nodePackage.text}
-                            </S.ProjectExperience.NodePackageTag>
-                          ))}
-                        </S.ProjectExperience.NodePackages>
+                        {projectExperience.nodePackages.length > 0 && (
+                          <S.ProjectExperience.NodePackages>
+                            {projectExperience.nodePackages.map(nodePackage => (
+                              <S.ProjectExperience.NodePackageTag key={nodePackage.id}>
+                                {nodePackage.text}
+                              </S.ProjectExperience.NodePackageTag>
+                            ))}
+                          </S.ProjectExperience.NodePackages>
+                        )}
                         <S.ProjectExperience.ConductContent>
                           {projectExperience.conductContent.map(conductItem => (
                             <S.ProjectExperience.ConductItem key={conductItem.id}>

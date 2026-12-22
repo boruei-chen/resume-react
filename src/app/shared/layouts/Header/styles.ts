@@ -9,9 +9,6 @@ const MenuNavItem = styled.li<{ $active: boolean }>`
   opacity: ${props => props.$active ? 1 : 0.65};
   transition: all .35s ease-out;
   cursor: pointer;
-  &:not(:last-child) {
-    margin-bottom: 1.25rem;
-  }
   &:hover {
     opacity: 1;
   }
@@ -21,6 +18,9 @@ const MenuNavList = styled.ul`
   list-style: none;
   margin: 0;
   padding: 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.25rem;
 `;
 
 const MenuNav = styled.nav``;
@@ -91,20 +91,16 @@ const Link = styled.a`
   &:hover {
     opacity: .75;
   }
-  &:not(:last-child) {
-    margin-right: .625rem;
-  }
-  ${responsive.breakpoint.small} {
-    &:not(:last-child) {
-      margin-right: .4375rem;
-    }
-  }
 `;
 
 const Links = styled.div`
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: .625rem;
+  ${responsive.breakpoint.small} {
+    column-gap: .4375rem;
+  }
 `;
 
 const Divider = styled.hr`
@@ -121,14 +117,8 @@ const Divider = styled.hr`
 const ContactItem = styled.li`
   font-size: .75rem;
   opacity: .45;
-  &:not(:last-child) {
-    margin-right: 1.25rem;
-  }
   ${responsive.breakpoint.small} {
     font-size: .625rem;
-    &:not(:last-child) {
-      margin-right: .75rem;
-    }
   }
 `;
 
@@ -139,8 +129,12 @@ const ContactList = styled.ul`
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: 1.25rem;
   ${responsive.breakpoint.medium} {
     margin-left: 0;
+  }
+  ${responsive.breakpoint.small} {
+    column-gap: .75rem;
   }
 `;
 
@@ -201,9 +195,6 @@ const NavItem = styled.li<{ $active: boolean }>`
   opacity: ${props => props.$active ? 1 : 0.65};
   transition: all .35s ease-out;
   cursor: pointer;
-  &:not(:last-child) {
-    margin-right: 1.875rem;
-  }
   &:hover {
     opacity: 1;
   }
@@ -211,11 +202,11 @@ const NavItem = styled.li<{ $active: boolean }>`
 
 const NavList = styled.ul`
   list-style: none;
-  margin: 0 0 0 1.875rem;
   padding: 0;
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: 1.875rem;
   ${responsive.breakpoint.medium} {
     display: none;
   }
@@ -225,7 +216,6 @@ const NavGalleryIcon = styled(Icon)<{ $active: boolean }>`
   width: 30px;
   height: 30px;
   opacity: ${props => props.$active ? 1 : 0.65};
-  margin-left: 1.875rem;
   transition: all .35s ease-out;
   cursor: pointer;
   &:hover {
@@ -234,7 +224,6 @@ const NavGalleryIcon = styled(Icon)<{ $active: boolean }>`
   ${responsive.breakpoint.medium} {
     width: 25px;
     height: 25px;
-    margin-left: 0;
   }
 `;
 
@@ -257,8 +246,10 @@ const Nav = styled.nav`
   display: flex;
   flex-direction: row;
   align-items: center;
+  column-gap: 1.875rem;
   ${responsive.breakpoint.medium} {
     width: calc(100% - (18px + 1.25rem));
+    column-gap: 0;
   }
 `;
 
