@@ -66,21 +66,22 @@ const CardInfo = styled.div`
 `;
 
 const CardMedia = styled.div`
+  width: 100%;
+  height: 100%;
   position: absolute;
-  top: 50%;
-  left: 0;
+  inset: 0;
   z-index: 1;
-  transform: translateY(-50%);
   img {
     width: 100%;
-    vertical-align: top;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
 `;
 
 const CardInner = styled.div`
   width: 280px;
-  height: 0;
-  padding-bottom: 128.57%;
+  aspect-ratio: 7 / 9;
   border-radius: 35px;
   box-shadow: 0 8px 20px ${rgba(variables.palette.base.black, 0.15)};
   overflow: hidden;

@@ -59,27 +59,25 @@ export const Main = Object.assign(
 
 // Profile
 const ProfileIcon = styled(Icon)`
+  width: auto;
   ${props => props.name === IconNamesEnum.LinkedIn && css`
-    width: 28px;
     height: 28px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 23px;
       height: 23px;
     }
   `}
   ${props => props.name === IconNamesEnum.GitHub && css`
-    width: 30.07px;
     height: 29px;
+    aspect-ratio: 84 / 81;
     ${responsive.breakpoint.medium} {
-      width: 24.88px;
       height: 24px;
     }
   `}
   ${props => props.name === IconNamesEnum.npm && css`
-    width: 42.85px;
     height: 18px;
+    aspect-ratio: 100 / 42;
     ${responsive.breakpoint.medium} {
-      width: 30.94px;
       height: 13px;
     }
   `}
@@ -169,10 +167,10 @@ const ProfileName = styled.div`
 
 const ProfileAvatar = styled(Avatar)`
   width: 200px;
-  height: 200px;
+  height: auto;
+  aspect-ratio: 1 / 1;
   ${responsive.breakpoint.medium} {
     width: 150px;
-    height: 150px;
   }
 `;
 
@@ -224,67 +222,60 @@ const SkillsSkillTag = styled.li<{ $nodePackage?: boolean }>`
 `;
 
 const SkillsIcon = styled(Icon)`
+  width: auto;
   ${props => props.name === IconNamesEnum.HTML && css`
-    width: 36.09px;
     height: 40px;
+    aspect-ratio: 74 / 82;
     ${responsive.breakpoint.medium} {
-      width: 31.57px;
       height: 35px;
     }
   `}
   ${props => props.name === IconNamesEnum.CSS && css`
-    width: 36.5px;
     height: 40px;
+    aspect-ratio: 73 / 80;
     ${responsive.breakpoint.medium} {
-      width: 31.93px;
       height: 35px;
     }
   `}
   ${props => props.name === IconNamesEnum.JavaScript && css`
-    width: 40px;
     height: 40px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 35px;
       height: 35px;
     }
   `}
   ${props => props.name === IconNamesEnum.TypeScript && css`
-    width: 40px;
     height: 40px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 35px;
       height: 35px;
     }
   `}
   ${props => props.name === IconNamesEnum.React && css`
-    width: 44.9px;
     height: 41px;
+    aspect-ratio: 92 / 84;
     ${responsive.breakpoint.medium} {
-      width: 39.42px;
       height: 36px;
     }
   `}
   ${props => props.name === IconNamesEnum.NextJs && css`
-    width: 41px;
     height: 41px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 36px;
       height: 36px;
     }
   `}
   ${props => props.name === IconNamesEnum.Angular && css`
-    width: 38.77px;
     height: 41px;
+    aspect-ratio: 87 / 92;
     ${responsive.breakpoint.medium} {
-      width: 34.04px;
       height: 36px;
     }
   `}
   ${props => props.name === IconNamesEnum.NodeJs && css`
-    width: 36.23px;
     height: 41px;
+    aspect-ratio: 76 / 86;
     ${responsive.breakpoint.medium} {
-      width: 31.81px;
       height: 36px;
     }
   `}
@@ -541,15 +532,17 @@ const WorkExperienceJobInformation = styled.div`
 
 const WorkExperienceCompanyLogo = styled.div`
   width: 100px;
-  height: 100px;
+  aspect-ratio: 1 / 1;
   border: 1px solid ${variables.palette.site.borderColor.primary};
+  flex-shrink: 0;
   img {
     width: 100%;
-    vertical-align: top;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
   ${responsive.breakpoint.medium} {
     width: 80px;
-    height: 80px;
   }
 `;
 
@@ -658,43 +651,39 @@ const ProjectExperienceNodePackages = styled.div`
 `;
 
 const ProjectExperienceIcon = styled(Icon)`
+  width: auto;
   ${props => props.name === IconNamesEnum.React && css`
-    width: 44.9px;
     height: 41px;
+    aspect-ratio: 92 / 84;
     ${responsive.breakpoint.medium} {
-      width: 36.12px;
       height: 33px;
     }
   `}
   ${props => props.name === IconNamesEnum.NextJs && css`
-    width: 41px;
     height: 41px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 33px;
       height: 33px;
     }
   `}
   ${props => props.name === IconNamesEnum.Angular && css`
-    width: 38.77px;
     height: 41px;
+    aspect-ratio: 87 / 92;
     ${responsive.breakpoint.medium} {
-      width: 31.2px;
       height: 33px;
     }
   `}
   ${props => props.name === IconNamesEnum.JavaScript && css`
-    width: 40px;
     height: 40px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 32px;
       height: 32px;
     }
   `}
   ${props => props.name === IconNamesEnum.TypeScript && css`
-    width: 40px;
     height: 40px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 32px;
       height: 32px;
     }
   `}
@@ -732,22 +721,22 @@ const ProjectExperienceItemContent = styled.div`
 
 const ProjectExperienceItemMedia = styled.div`
   width: 49.107142%;
-  height: 0;
-  padding-bottom: 23.709%;
+  aspect-ratio: 2560 / 1230;
   border-radius: 15px;
   box-shadow: 0 8px 20px ${rgba(variables.palette.base.black, 0.15)};
   overflow: hidden;
+  flex-shrink: 0;
   img {
     width: 100%;
-    vertical-align: top;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
   ${responsive.breakpoint.medium} {
     width: 420px;
-    padding-bottom: 202.77px;
   }
   ${responsive.breakpoint.small} {
     width: 100%;
-    padding-bottom: 48.28%;
   }
 `;
 
@@ -887,67 +876,60 @@ const SideProjectsHeader = styled.div`
 `;
 
 const SideProjectsIcon = styled(Icon)`
+  width: auto;
   ${props => props.name === IconNamesEnum.React && css`
-    width: 44.9px;
     height: 41px;
+    aspect-ratio: 92 / 84;
     ${responsive.breakpoint.medium} {
-      width: 36.12px;
       height: 33px;
     }
   `}
   ${props => props.name === IconNamesEnum.Angular && css`
-    width: 38.77px;
     height: 41px;
+    aspect-ratio: 87 / 92;
     ${responsive.breakpoint.medium} {
-      width: 31.2px;
       height: 33px;
     }
   `}
   ${props => props.name === IconNamesEnum.JavaScript && css`
-    width: 40px;
     height: 40px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 32px;
       height: 32px;
     }
   `}
   ${props => props.name === IconNamesEnum.TypeScript && css`
-    width: 40px;
     height: 40px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 32px;
       height: 32px;
     }
   `}
   ${props => props.name === IconNamesEnum.Storybook && css`
-    width: 20.23px;
     height: 25px;
+    aspect-ratio: 68 / 84;
     ${responsive.breakpoint.medium} {
-      width: 18.61px;
       height: 23px;
     }
   `}
   ${props => props.name === IconNamesEnum.GitHub && css`
-    width: 23.85px;
     height: 23px;
+    aspect-ratio: 84 / 81;
     ${responsive.breakpoint.medium} {
-      width: 21.77px;
       height: 21px;
     }
   `}
   ${props => props.name === IconNamesEnum.npm && css`
-    width: 35.71px;
     height: 15px;
+    aspect-ratio: 100 / 42;
     ${responsive.breakpoint.medium} {
-      width: 30.94px;
       height: 13px;
     }
   `}
   ${props => props.name === IconNamesEnum.Redirect && css`
-    width: 23px;
     height: 23px;
+    aspect-ratio: 1 / 1;
     ${responsive.breakpoint.medium} {
-      width: 21px;
       height: 21px;
     }
   `}
@@ -964,16 +946,16 @@ const SideProjectsItemContent = styled.div`
 
 const SideProjectsItemLanguage = styled.div`
   width: 100px;
-  height: 100px;
+  aspect-ratio: 1 / 1;
   background-color: ${variables.palette.block.bgColor.primary};
   border-radius: 30px;
+  flex-shrink: 0;
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
   ${responsive.breakpoint.medium} {
     width: 80px;
-    height: 80px;
     border-radius: 25px;
   }
   ${responsive.breakpoint.small} {

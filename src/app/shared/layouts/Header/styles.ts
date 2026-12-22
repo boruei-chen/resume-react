@@ -214,7 +214,8 @@ const NavList = styled.ul`
 
 const NavGalleryIcon = styled(Icon)<{ $active: boolean }>`
   width: 30px;
-  height: 30px;
+  height: auto;
+  aspect-ratio: 1 / 1;
   opacity: ${props => props.$active ? 1 : 0.65};
   transition: all .35s ease-out;
   cursor: pointer;
@@ -223,19 +224,18 @@ const NavGalleryIcon = styled(Icon)<{ $active: boolean }>`
   }
   ${responsive.breakpoint.medium} {
     width: 25px;
-    height: 25px;
   }
 `;
 
 const NavAvatar = styled(Avatar)`
   width: 50px;
-  height: 50px;
+  height: auto;
+  aspect-ratio: 1 / 1;
   opacity: 0;
   visibility: hidden;
   cursor: pointer;
   ${responsive.breakpoint.medium} {
     width: 45px;
-    height: 45px;
     margin: 0 auto;
     transform: translateX(calc((25px + (18px + 1.25rem)) / 2));
   }
