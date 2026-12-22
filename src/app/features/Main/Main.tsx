@@ -148,7 +148,7 @@ const Main = () => {
                     <S.WorkExperience.Item key={workExperience.id}>
                       <S.WorkExperience.ItemHeader>
                         <S.WorkExperience.CompanyLogo>
-                          <img src={assetsService.resolveImage(`company/${workExperience.company.logo}`)} alt={workExperience.company.name} />
+                          <img src={assetsService.resolveImage(`company/${workExperience.company.logo}`)} alt={workExperience.company.name} loading="lazy" />
                         </S.WorkExperience.CompanyLogo>
                         <S.WorkExperience.JobInformation>
                           <S.WorkExperience.JobTitle>{workExperience.jobTitle}</S.WorkExperience.JobTitle>
@@ -197,7 +197,7 @@ const Main = () => {
                   {pageDataState.projectExperience.map(projectExperience => (
                     <S.ProjectExperience.Item key={projectExperience.id}>
                       <S.ProjectExperience.ItemMedia>
-                        <img src={assetsService.resolveImage(`projects/${projectExperience.media.cover}`)} alt={projectExperience.name} />
+                        <img src={assetsService.resolveImage(`projects/${projectExperience.media.cover}`)} alt={projectExperience.name} loading="lazy" />
                       </S.ProjectExperience.ItemMedia>
                       <S.ProjectExperience.ItemContent>
                         <S.ProjectExperience.Name>{projectExperience.name}</S.ProjectExperience.Name>
